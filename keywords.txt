@@ -1,0 +1,41 @@
+#######################################
+# Syntax Coloring Map Switch
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+GeneralBuffer   KEYWORD1	GeneralBuffer
+FIFO    KEYWORD1   FIFO
+LIFO    KEYWORD1   LIFO
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+hasValues	KEYWORD2
+hasValue	KEYWORD2
+hasFreeCapacity	KEYWORD2
+getFreeCapacity	KEYWORD2
+getUsedCapacity	KEYWORD2
+getFirstValue	KEYWORD2
+putFirstValue	KEYWORD2
+getValueAtPos	KEYWORD2
+putValueAtPos	KEYWORD2
+getLastValue	KEYWORD2
+putLastValue	KEYWORD2
+valueAtPos	KEYWORD2
+overwriteValueAtPos	KEYWORD2
+reset	KEYWORD2
+findValueAtPos	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+GB_COMP_EQUAL	LITERAL1
+GB_COMP_GREATER_EQUAL	LITERAL1
+GB_COMP_GREATER	LITERAL1
+GB_COMP_LESS	LITERAL1
+GB_COMP_LESS_EQUAL	LITERAL1
